@@ -1,0 +1,16 @@
+# Ignorar archivos temporales de KNIME
+*.table
+*.data
+*.tmp
+*.log
+
+# Ignorar carpetas de caché y datos grandes
+data/
+*/data/
+
+# Permitir datos de ejemplo pequeños (descomenta y ajusta si es necesario)
+#!*/data/ejemplo.csv
+
+# Ignorar archivos de sistema
+.DS_Store
+Thumbs.db
